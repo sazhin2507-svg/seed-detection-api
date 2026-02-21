@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+ultralytics
+opencv-python-headless  # Для работы без графического интерфейса (на сервере)
+numpy
+Pillow
+python-multipart       # Для работы с UploadFile
